@@ -2,8 +2,6 @@
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (posting/answering questions).
-
-## Hosting on Heroku
 ## Posts
 * Logged in users can create posts with images and description.
 * Logged in users can edit and delete their own posts.
