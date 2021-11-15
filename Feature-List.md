@@ -4,10 +4,10 @@
 * Users can't use certain features without logging in (posting/answering questions).
 
 ## Hosting on Heroku
-## Questions
-* Logged in users can post questions.
-* Logged in users can edit and delete their own questions.
-* All users can view a sampling of the most recent questions.
+## Posts
+* Logged in users can create posts with images and description.
+* Logged in users can edit and delete their own posts.
+* All users can view all images with description.
 ## Answers
 * Logged in users can post answers on questions.
 * Logged in users can edit and delete their own answers.
