@@ -1,5 +1,5 @@
 # Users
-## signup
+## Sign Up
 
 # Posts
 
