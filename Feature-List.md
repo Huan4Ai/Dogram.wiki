@@ -12,5 +12,6 @@
 * Logged in user can comment on a specified post with description.
 * Logged in user can edit/delete his comments.
 * All user can view all comments.
-## Search Questions
-* Users can search for questions by name in a search bar.
+## Likes
+* Logged in user can like or remove like a specified image.
+* All users can view the numbers of likes of a specified image.
