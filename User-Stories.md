@@ -9,6 +9,11 @@
   * When I'm on the login form, I would like to be able to enter my email and password. I would like to be logged in if my log-in was successful.
   * When I enter invalid information, I would want the site to inform me what fields did not pass validation and why and repopulate the data.
 
+### Demo User
+* As an unregistered user, I want to be able to explore the functionalities on the site.
+  * When I'm on the login form, I can click on a Demo User button to log me in and allow me access the website as a normal user.
+
+
 # Posts
 
 # Comments
