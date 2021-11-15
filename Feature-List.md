@@ -8,9 +8,9 @@
 * Logged in users can create posts with images and description.
 * Logged in users can edit and delete their own posts.
 * All users can view all images with description.
-## Answers
-* Logged in users can post answers on questions.
-* Logged in users can edit and delete their own answers.
-* All users can view answers or questions.
+## Comments
+* Logged in user can comment on a specified post with description.
+* Logged in user can edit/delete his comments.
+* All user can view all comments.
 ## Search Questions
 * Users can search for questions by name in a search bar.
