@@ -1,4 +1,4 @@
-## Welcome to the react-project-planning-Doguora wiki!
+## Welcome to the Dogram wiki!
 
 This example will be based off Instagram.
 
