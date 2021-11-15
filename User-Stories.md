@@ -4,6 +4,8 @@
   * When I'm on the sign-up form, I would like to be able to enter my first name, last name, email, username, and preferred password on a clearly laid out form. I would like the website to log me in upon successful completion of the sign-up form.
   * When I'm on the sign-up form, if I enter invalid data, I would like the website to inform me of the validations I failed to pass. 
 # Posts
+### Login
+* As a visitor or unauthorized user, I want to be able to log-in through the website's front page log-in button.
 
 # Comments
 
