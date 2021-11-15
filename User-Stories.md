@@ -6,6 +6,7 @@
 
 ### Login
 * As a visitor or unauthorized user, I want to be able to log-in through the website's front page log-in button.
+  * When I'm on the login form, I would like to be able to enter my email and password. I would like to be logged in if my log-in was successful.
 
 # Posts
 
