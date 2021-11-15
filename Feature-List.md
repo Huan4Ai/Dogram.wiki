@@ -15,3 +15,6 @@
 ## Likes
 * Logged in user can like or remove like a specified image.
 * All users can view the numbers of likes of a specified image.
+## Followers
+* Logged in user can follow/unfollow other users.
+* Logged in user can see the list of followers and followings.
