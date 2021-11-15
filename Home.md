@@ -9,8 +9,10 @@ This example will be based off Instagram.
 ## [[Feature List | Feature List]]
 List of features needed for the minimum viable product, MVP
 
+## [[User Stories | User Stories]]
+List of user stories for each feature and their respective acceptance criteria
+
 ## [[Database Schema | Database Schema]]
 Schema of the PostgreSQL database
 
-## [[User Stories | User Stories]]
-List of user stories for each feature and their respective acceptance criteria
+
