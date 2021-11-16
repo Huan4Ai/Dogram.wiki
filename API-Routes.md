@@ -9,3 +9,13 @@
   * POST /posts - Adds a new post to the database
   * PUT /posts/:id - edits existing post info
   * DELETE /posts/:id - Destroys an existing post in the database
+
+# Comment
+  * POST /posts/:id/comments - adds a new comment to the corresponding post
+  * PUT /posts/:id/comments/:id - edits an existing comment
+  * DELETE /posts/:id/comments/:id - deletes an existing comment
+
+# Likes
+  * GET /posts/:id/likes - fetches all likes in a post
+  * POST /posts/:id/likes - adds a like to a post
+  * DELETE /posts/:id/likes - deletes a like to a post
