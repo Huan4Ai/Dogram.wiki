@@ -13,6 +13,8 @@
 * As an unregistered user, I want to be able to explore the functionalities on the site.
   * When I'm on the login form, I can click on a Demo User button to log me in and allow me access the website as a normal user.
 
+### Log Out
+* As a logged-in user, I want to log out via a log out button on the navigation bar. The log out modal will be displayed once the button is clicked.
 
 # Posts
 
