@@ -17,6 +17,12 @@
 * As a logged-in user, I want to log out via a log out button on the navigation bar. The log out modal will be displayed once the button is clicked.
 
 # Posts
+* As a logged in user, I can:
+  * View all posts from my followings.
+  * Create new post by clicking the "+" icon on the top right navigation bar.
+  * Edit a post by clicking edit button inside my profile page.
+  * Delete a post by clicking delete button inside my profile page.
+
 
 # Comments
 
