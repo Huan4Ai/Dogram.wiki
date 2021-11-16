@@ -34,7 +34,11 @@
 
 
 # Likes
-* As a logged in user, I can:
-  * I want to see specific users that liked a post by clicking the number of likes
+* As a logged in user:
+  * I want to see specific users that liked a post by clicking the number of likes.
+  * I want to give a like by clicking  the like icon.
+  * I want to revoke my like by clicking the like icon again.
 
 # Followers
+* As a logged in user:
+  * I want the option to follow other users by clicking the follow button. I would be able to see their posts on my feed page.
