@@ -11,7 +11,10 @@ List of user stories for each feature and their respective acceptance criteria
 ## [[Database Schema | Database Schema]]
 Schema of the PostgreSQL database
 
+## [[API Routes| API Routes]]
+
+## [[Fronted Routes| Frontend Routes]]
+
 ## [[Wireframes | Wireframes]]
 
-## [[API Routes| API Routes]]
 
