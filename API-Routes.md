@@ -19,3 +19,9 @@
   * GET /posts/:id/likes - fetches all likes in a post
   * POST /posts/:id/likes - adds a like to a post
   * DELETE /posts/:id/likes - deletes a like to a post
+
+# Followers
+  * GET /users/:username/followers - fetches all followers pertaining to a user
+  * GET /users/:username/following - fetches all users the corresponding users follows
+  * POST /users/:id/followers - creates a new one way follow relationship between two users
+  * DELETE /users/:id/followers - deletes a follow relationship
