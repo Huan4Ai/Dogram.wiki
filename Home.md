@@ -11,4 +11,5 @@ List of user stories for each feature and their respective acceptance criteria
 ## [[Database Schema | Database Schema]]
 Schema of the PostgreSQL database
 
+## [[Wireframes | Wireframes]]
 
