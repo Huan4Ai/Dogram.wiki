@@ -25,6 +25,10 @@
 
 
 # Comments
+* As a logged in user, I can:
+  * Read all comments on a post.
+  * Write a comment on a post by typing in the textfield below the post.
+
 
 # Likes
 
