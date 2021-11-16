@@ -28,6 +28,8 @@
 * As a logged in user, I can:
   * Read all comments on a post.
   * Write a comment on a post by typing in the textfield below the post.
+  * Edit a comment on a post by tying in the pop up modal.
+  * Delete a comment on a post by clicking the delete button next to the comment.
 
 
 # Likes
